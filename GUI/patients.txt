@@ -1,0 +1,12 @@
+ID: 5001
+Name: atharav
+Age: 21
+Gender: male
+Contact: 1234554321
+Disease: fever
+ID: 5002
+Name: aditi
+Age: 21
+Gender: female
+Contact: 5432112345
+Disease: tumor
